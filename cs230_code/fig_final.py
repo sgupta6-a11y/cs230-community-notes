@@ -38,5 +38,5 @@ for obj,lab,mk in [('dirmult','DM','o'),('hybrid','Hybrid','s'),('triage','Triag
 ax[1].axhline(0,c='gray',ls='--',lw=1,label='proportion CE')
 ax[1].set_xticks(ks);ax[1].set_xlabel('Early ratings observed ($k$)');ax[1].set_ylabel(r'$\Delta$ triage LL ($10^{-3}$ nats/rating)')
 ax[1].legend(fontsize=6.5);ax[1].set_title('(b) Early triage vs. proportion CE (large val)',fontsize=9)
-plt.tight_layout();plt.savefig('/home/claude/final/fig_main.pdf');plt.savefig('fig.png',dpi=120)
+plt.tight_layout();plt.savefig('/home/final/fig_main.pdf');plt.savefig('fig.png',dpi=120)
 json.dump(stats,open('calib_stats.json','w'),indent=1);print(stats)
