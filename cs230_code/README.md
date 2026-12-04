@@ -1,7 +1,7 @@
 # Count-aware prediction of helpfulness and disagreement in Community Notes (CS230)
 
 Data (not included): Birdwatch release of Saeed et al. (2022), https://github.com/mojsaeed/BirdWatch (MIT):
-`notes-00000.tsv`, `ratings-00000.tsv`, `BW_EN_tweets.csv`. Put them in the working directory (or pass `--data_dir`).
+`notes-00000.tsv`, `ratings-00000.tsv`, `BW_EN_tweets.csv`.
 CommunityNotes (Xing et al., 2026) is NOT redistributed here; request access via https://github.com/ruixing76/Helpfulness-FCExp
 and point the code at your local copy.
 
